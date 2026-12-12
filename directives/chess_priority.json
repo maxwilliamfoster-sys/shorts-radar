@@ -1,0 +1,13 @@
+{
+ "generated": "2026-12-12T00:22:41Z",
+ "levers": [
+  "title_mate_tag"
+ ],
+ "evidence": {
+  "title_mate_tag": {
+   "feature": "mate_in_n",
+   "days_above": 5,
+   "days_seen": 5
+  }
+ }
+}

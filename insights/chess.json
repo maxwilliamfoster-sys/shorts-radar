@@ -1,0 +1,598 @@
+{
+ "generated": 1797034961,
+ "niche": "chess",
+ "n_videos": 1581,
+ "n_scored": 961,
+ "n_channels": 68,
+ "breaking": [
+  {
+   "title": "EnPordsant",
+   "channel": "Pietro Checkmate",
+   "views": 416093,
+   "ratio": 9.7,
+   "age_h": 30,
+   "duration": 6,
+   "subs": 273000,
+   "url": "https://youtube.com/shorts/n6oC7aEROoA"
+  },
+  {
+   "title": "💔 HE LOST THE CROWN 😭 BUT WON EVERYONE'S HEART! ❤️ #chess #gukesh",
+   "channel": "SMART AVANI",
+   "views": 35610,
+   "ratio": 6.0,
+   "age_h": 22,
+   "duration": 30,
+   "subs": 5220,
+   "url": "https://youtube.com/shorts/PB24BPAiWvI"
+  },
+  {
+   "title": "Black To Play Mate In 2 🤔🧩♟️ #chess #rook #chess #puzzle #siciliandefense #checkmate",
+   "channel": "YT Chess Sindh",
+   "views": 26081,
+   "ratio": 6.0,
+   "age_h": 30,
+   "duration": 7,
+   "subs": 18000,
+   "url": "https://youtube.com/shorts/yXseaB7hbdk"
+  },
+  {
+   "title": "The safest king in the world ✅#chessgame #chesscom #chessplayer #chesstactics #chesstraps",
+   "channel": "Chess with rajdeep ",
+   "views": 408963,
+   "ratio": 5.6,
+   "age_h": 6,
+   "duration": 6,
+   "subs": 5080,
+   "url": "https://youtube.com/shorts/iXGUBtrDaZU"
+  },
+  {
+   "title": "💎 WE HAVE A NEW WORLD CHAMPION! 👑 JAVOKHIR SINDAROV! 🇺🇿 #chess #JavokhirSindarov",
+   "channel": "SMART AVANI",
+   "views": 24235,
+   "ratio": 4.1,
+   "age_h": 26,
+   "duration": 30,
+   "subs": 5220,
+   "url": "https://youtube.com/shorts/yDDd9zSG42A"
+  },
+  {
+   "title": "Makes no sense #chess #foryou #shorts #shortvideo",
+   "channel": "Full Strive",
+   "views": 72832,
+   "ratio": 4.0,
+   "age_h": 31,
+   "duration": 8,
+   "subs": 4520,
+   "url": "https://youtube.com/shorts/jahysTf6bc0"
+  }
+ ],
+ "top_outliers": [
+  {
+   "title": "The safest king in the world ✅#chess #chessgame #chesscom #chessplayer #chesstactics #chesstricks",
+   "channel": "Chess with rajdeep ",
+   "views": 5230244,
+   "ratio": 71.9,
+   "age_h": 69,
+   "duration": 6,
+   "subs": 5080,
+   "url": "https://youtube.com/shorts/BN3iZ3HmUds"
+  },
+  {
+   "title": "His Fingers Turned Black… Then Came K2 😳🏔️",
+   "channel": "VoltiqMotion",
+   "views": 2229026,
+   "ratio": 71.8,
+   "age_h": 248,
+   "duration": 51,
+   "subs": 11200,
+   "url": "https://youtube.com/shorts/3eNaLHs0fLM"
+  },
+  {
+   "title": "Nobody Knows What the Lion King Intro Means🤯😂",
+   "channel": "VoltiqMotion",
+   "views": 1910660,
+   "ratio": 61.6,
+   "age_h": 359,
+   "duration": 57,
+   "subs": 8920,
+   "url": "https://youtube.com/shorts/2iHpK0ElC-U"
+  },
+  {
+   "title": "What type of opponents I get !! ♟️ #chess  #chessshorts  #memes  #checkmate  #brilliantmove #gambit",
+   "channel": "King's Gambit",
+   "views": 3285344,
+   "ratio": 59.1,
+   "age_h": 174,
+   "duration": 22,
+   "subs": 1860,
+   "url": "https://youtube.com/shorts/AA8So27yDUI"
+  },
+  {
+   "title": "💎 BRILLIANT ROOK SACRIFICE! THE ROOK IS OFFERED… BUT WHY? ##chess #shorts #viral",
+   "channel": "SMART AVANI",
+   "views": 313343,
+   "ratio": 52.9,
+   "age_h": 206,
+   "duration": 11,
+   "subs": 5220,
+   "url": "https://youtube.com/shorts/E2pRkSjoIWE"
+  },
+  {
+   "title": "The safest king in the world ✅#chess #chesscom #chessplayer #chesstactics #chesstraps #chessshorts",
+   "channel": "Chess with rajdeep ",
+   "views": 3148725,
+   "ratio": 43.3,
+   "age_h": 108,
+   "duration": 6,
+   "subs": 5080,
+   "url": "https://youtube.com/shorts/FeL8U7ZbMwo"
+  },
+  {
+   "title": "This Fan Saved a Life on the OTHER Team 🏒🙏",
+   "channel": "VoltiqMotion",
+   "views": 1284335,
+   "ratio": 41.4,
+   "age_h": 296,
+   "duration": 51,
+   "subs": 10300,
+   "url": "https://youtube.com/shorts/BV7LI43szfM"
+  },
+  {
+   "title": "The Safest king in the world ✅#chess #chessgame #chesscom #chessplayer #chesstactics #chesspuzzle",
+   "channel": "Chesswithrajdeep ",
+   "views": 1917920,
+   "ratio": 40.5,
+   "age_h": 356,
+   "duration": 6,
+   "subs": 3750,
+   "url": "https://youtube.com/shorts/mRmDSnqyCI4"
+  }
+ ],
+ "top_quartile_cut": 1.82,
+ "feature_lift": [
+  {
+   "feature": "dur46-90s",
+   "lift": 1.37,
+   "share_top": 0.149,
+   "share_all": 0.109,
+   "n": 105,
+   "median_outlier": 0.95
+  },
+  {
+   "feature": "dur>90s",
+   "lift": 1.36,
+   "share_top": 0.054,
+   "share_all": 0.04,
+   "n": 38,
+   "median_outlier": 0.86
+  },
+  {
+   "feature": "brilliant/blunder",
+   "lift": 1.31,
+   "share_top": 0.365,
+   "share_all": 0.279,
+   "n": 268,
+   "median_outlier": 1.11
+  },
+  {
+   "feature": "can_you",
+   "lift": 1.29,
+   "share_top": 0.05,
+   "share_all": 0.039,
+   "n": 37,
+   "median_outlier": 1.08
+  },
+  {
+   "feature": "mate_in_n",
+   "lift": 1.29,
+   "share_top": 0.05,
+   "share_all": 0.039,
+   "n": 37,
+   "median_outlier": 1.34
+  },
+  {
+   "feature": "caps_word",
+   "lift": 1.26,
+   "share_top": 0.282,
+   "share_all": 0.224,
+   "n": 215,
+   "median_outlier": 1.0
+  },
+  {
+   "feature": "long_title(>=12w)",
+   "lift": 1.26,
+   "share_top": 0.079,
+   "share_all": 0.062,
+   "n": 60,
+   "median_outlier": 1.01
+  },
+  {
+   "feature": "first_person",
+   "lift": 1.17,
+   "share_top": 0.041,
+   "share_all": 0.035,
+   "n": 34,
+   "median_outlier": 1.21
+  },
+  {
+   "feature": "second_person",
+   "lift": 1.1,
+   "share_top": 0.087,
+   "share_all": 0.079,
+   "n": 76,
+   "median_outlier": 1.04
+  },
+  {
+   "feature": "dur<=20s",
+   "lift": 1.05,
+   "share_top": 0.643,
+   "share_all": 0.611,
+   "n": 587,
+   "median_outlier": 1.01
+  },
+  {
+   "feature": "number",
+   "lift": 1.04,
+   "share_top": 0.174,
+   "share_all": 0.168,
+   "n": 161,
+   "median_outlier": 1.0
+  },
+  {
+   "feature": "posted_06-12utc",
+   "lift": 1.02,
+   "share_top": 0.282,
+   "share_all": 0.278,
+   "n": 267,
+   "median_outlier": 1.0
+  },
+  {
+   "feature": "posted_12-18utc",
+   "lift": 1.02,
+   "share_top": 0.402,
+   "share_all": 0.395,
+   "n": 380,
+   "median_outlier": 1.0
+  },
+  {
+   "feature": "emoji",
+   "lift": 0.98,
+   "share_top": 0.585,
+   "share_all": 0.595,
+   "n": 572,
+   "median_outlier": 1.0
+  },
+  {
+   "feature": "posted_18-24utc",
+   "lift": 0.98,
+   "share_top": 0.149,
+   "share_all": 0.153,
+   "n": 147,
+   "median_outlier": 1.0
+  },
+  {
+   "feature": "posted_00-06utc",
+   "lift": 0.96,
+   "share_top": 0.166,
+   "share_all": 0.174,
+   "n": 167,
+   "median_outlier": 0.88
+  },
+  {
+   "feature": "hashtags_in_title",
+   "lift": 0.93,
+   "share_top": 0.685,
+   "share_all": 0.734,
+   "n": 705,
+   "median_outlier": 1.0
+  },
+  {
+   "feature": "famous_player",
+   "lift": 0.87,
+   "share_top": 0.237,
+   "share_all": 0.271,
+   "n": 260,
+   "median_outlier": 0.89
+  },
+  {
+   "feature": "short_title(<=6w)",
+   "lift": 0.86,
+   "share_top": 0.527,
+   "share_all": 0.616,
+   "n": 592,
+   "median_outlier": 0.97
+  },
+  {
+   "feature": "question",
+   "lift": 0.83,
+   "share_top": 0.116,
+   "share_all": 0.14,
+   "n": 135,
+   "median_outlier": 0.99
+  },
+  {
+   "feature": "dur21-45s",
+   "lift": 0.64,
+   "share_top": 0.154,
+   "share_all": 0.24,
+   "n": 231,
+   "median_outlier": 0.97
+  }
+ ],
+ "winning_words": [
+  {
+   "word": "happy",
+   "lift": 3.99,
+   "in_winners": 4
+  },
+  {
+   "word": "old",
+   "lift": 3.99,
+   "in_winners": 4
+  },
+  {
+   "word": "royal",
+   "lift": 3.99,
+   "in_winners": 4
+  },
+  {
+   "word": "genius",
+   "lift": 3.19,
+   "in_winners": 4
+  },
+  {
+   "word": "in2",
+   "lift": 3.19,
+   "in_winners": 4
+  },
+  {
+   "word": "meow",
+   "lift": 3.1,
+   "in_winners": 7
+  },
+  {
+   "word": "safest",
+   "lift": 2.99,
+   "in_winners": 6
+  },
+  {
+   "word": "fischer",
+   "lift": 2.85,
+   "in_winners": 5
+  },
+  {
+   "word": "only",
+   "lift": 2.85,
+   "in_winners": 5
+  },
+  {
+   "word": "boss",
+   "lift": 2.79,
+   "in_winners": 7
+  },
+  {
+   "word": "gambit",
+   "lift": 2.33,
+   "in_winners": 7
+  },
+  {
+   "word": "bobby",
+   "lift": 2.28,
+   "in_winners": 4
+  }
+ ],
+ "duration_bands": {
+  "21-45s": {
+   "n": 231,
+   "median_outlier": 0.97
+  },
+  "≤20s": {
+   "n": 587,
+   "median_outlier": 1.01
+  },
+  ">90s": {
+   "n": 38,
+   "median_outlier": 0.86
+  },
+  "46-90s": {
+   "n": 105,
+   "median_outlier": 0.95
+  }
+ },
+ "you": {
+  "videos": 20,
+  "median_views": 1205.5,
+  "median_v24": 1102,
+  "niche_small_channels_median_v24": 12904,
+  "niche_small_channels_n": 855,
+  "best": {
+   "title": "Can you match Grandmaster Adham Fawzy? Win material.",
+   "channel": "Candidate Moves · Chess Puzzles",
+   "views": 3130,
+   "ratio": null,
+   "age_h": 63,
+   "duration": 15,
+   "subs": 60,
+   "url": "https://youtube.com/shorts/0Nhh6_ixd2k"
+  },
+  "titles": [
+   "Anish Giri spotted this quiet move in a one-minute game. Your turn",
+   "Black to play. A grandmaster missed the pin here",
+   "Magnus Carlsen saw this in a one-minute game — can you?",
+   "Andrew Tang didn't see this deflection. Will you?",
+   "Grandmaster Stamatis Kourkoulos spotted this decoy in a three-minute game. Your turn",
+   "Black to play: Grandmaster Grigoriy Oparin found the quiet move. Can you?",
+   "Can you match Grandmaster Adham Fawzy? Win material.",
+   "Grandmaster Vladislav Artemiev missed this in a one-minute game — can you see it?",
+   "Grandmaster Gawain Jones saw this in a three-minute game — can you?",
+   "Magnus Carlsen didn't see this sacrifice. Will you?"
+  ],
+  "durations": [
+   23,
+   15,
+   20,
+   19,
+   16,
+   15,
+   15,
+   24,
+   15,
+   21
+  ]
+ },
+ "winner_median_duration": 15,
+ "gaps": [
+  {
+   "feature": "dur46-90s",
+   "lift": 1.37,
+   "share_top": 0.149,
+   "share_all": 0.109,
+   "n": 105,
+   "median_outlier": 0.95,
+   "own_share": 0.0
+  },
+  {
+   "feature": "dur>90s",
+   "lift": 1.36,
+   "share_top": 0.054,
+   "share_all": 0.04,
+   "n": 38,
+   "median_outlier": 0.86,
+   "own_share": 0.0
+  },
+  {
+   "feature": "brilliant/blunder",
+   "lift": 1.31,
+   "share_top": 0.365,
+   "share_all": 0.279,
+   "n": 268,
+   "median_outlier": 1.11,
+   "own_share": 0.0
+  },
+  {
+   "feature": "mate_in_n",
+   "lift": 1.29,
+   "share_top": 0.05,
+   "share_all": 0.039,
+   "n": 37,
+   "median_outlier": 1.34,
+   "own_share": 0.0
+  },
+  {
+   "feature": "caps_word",
+   "lift": 1.26,
+   "share_top": 0.282,
+   "share_all": 0.224,
+   "n": 215,
+   "median_outlier": 1.0,
+   "own_share": 0.0
+  }
+ ],
+ "hypotheses": [
+  {
+   "change": "Add emojis and strong adjectives (e.g., \"BRILLIANT\", \"SAFEST\") to titles",
+   "why": "Winner titles that include emojis and bold adjectives consistently achieve higher view lifts, suggesting they attract more clicks.",
+   "evidence": [
+    "💎 BRILLIANT ROOK SACRIFICE! THE ROOK IS OFFERED… BUT WHY? ##chess #shorts #viral",
+    "💔 HE LOST THE CROWN 😭 BUT WON EVERYONE'S HEART! ❤️ #chess #gukesh"
+   ],
+   "how_to_test": "Create two versions of the same short: one with a plain title (e.g., \"Grandmaster missed a quiet move\") and one with emojis and adjectives (e.g., \"💎 BRILLIANT QUIET MOVE! Grandmaster missed it\"). Publish both at similar times and compare view‑through rate and total views over 48 hours."
+  },
+  {
+   "change": "Incorporate a direct challenge using second‑person phrasing (e.g., \"Can you...?\") combined with a numeric hook (e.g., \"Mate in 2\")",
+   "why": "Winner titles that contain challenge phrasing and numeric puzzle tags (\"mate_in_n\") have documented lift, and combining both may amplify engagement.",
+   "evidence": [
+    "Black To Play Mate In 2 🤔🧩♟️ #chess #rook #chess #puzzle #siciliandefense #checkmate",
+    "What type of opponents I get !! ♟️ #chess  #chessshorts  #memes  #checkmate  #brilliantmove #gambit"
+   ],
+   "how_to_test": "Release two shorts: one titled \"Can you find Mate in 2? 🤔🧩♟️\" and another titled \"Mate in 2 puzzle\" (no direct address). Track click‑through rate and total views for each over a week."
+  }
+ ],
+ "stability": {
+  "brilliant/blunder": {
+   "days_above": 5,
+   "days_seen": 5
+  },
+  "mate_in_n": {
+   "days_above": 5,
+   "days_seen": 5
+  },
+  "can_you": {
+   "days_above": 3,
+   "days_seen": 5
+  },
+  "dur>90s": {
+   "days_above": 5,
+   "days_seen": 5
+  },
+  "posted_00-06utc": {
+   "days_above": 1,
+   "days_seen": 5
+  },
+  "caps_word": {
+   "days_above": 2,
+   "days_seen": 5
+  },
+  "dur<=20s": {
+   "days_above": 0,
+   "days_seen": 5
+  },
+  "posted_06-12utc": {
+   "days_above": 0,
+   "days_seen": 5
+  },
+  "dur46-90s": {
+   "days_above": 4,
+   "days_seen": 5
+  },
+  "first_person": {
+   "days_above": 4,
+   "days_seen": 5
+  },
+  "hashtags_in_title": {
+   "days_above": 0,
+   "days_seen": 5
+  },
+  "short_title(<=6w)": {
+   "days_above": 0,
+   "days_seen": 5
+  },
+  "number": {
+   "days_above": 0,
+   "days_seen": 5
+  },
+  "posted_12-18utc": {
+   "days_above": 0,
+   "days_seen": 5
+  },
+  "question": {
+   "days_above": 0,
+   "days_seen": 5
+  },
+  "emoji": {
+   "days_above": 0,
+   "days_seen": 5
+  },
+  "second_person": {
+   "days_above": 2,
+   "days_seen": 5
+  },
+  "famous_player": {
+   "days_above": 0,
+   "days_seen": 5
+  },
+  "posted_18-24utc": {
+   "days_above": 0,
+   "days_seen": 5
+  },
+  "long_title(>=12w)": {
+   "days_above": 1,
+   "days_seen": 5
+  },
+  "dur21-45s": {
+   "days_above": 0,
+   "days_seen": 5
+  }
+ },
+ "claude_prompt": "Improve my chess Shorts channel (@CandidateMoves). Repo: @@REPO@@ (GitHub: chess-puzzle-automation).\n\nEvidence from my Shorts Radar on 2026-12-12: 68 competitor channels, 1581 Shorts tracked, 961 old enough to score. Outlier score = a Short's views divided by that channel's normal Short.\n\nWhere I am: my last 20 Shorts median 1,102 views at 24h; small competitors (<50k subs, n=855) median 12,904.\n\nLength: my Shorts run a median 18s; the winning Shorts run a median 15s.\n\nWhat over-indexes among the top quarter of competitor Shorts (share in winners vs share overall):\n- dur46-90s: 1.37x (15% vs 11%, n=105) [4 of 5 days]\n- dur>90s: 1.36x (5% vs 4%, n=38) [5 of 5 days]\n- brilliant/blunder: 1.31x (36% vs 28%, n=268) [5 of 5 days]\n- can_you: 1.29x (5% vs 4%, n=37) [3 of 5 days]\n- mate_in_n: 1.29x (5% vs 4%, n=37) [5 of 5 days]\n- caps_word: 1.26x (28% vs 22%, n=215) [2 of 5 days]\n- long_title(>=12w): 1.26x (8% vs 6%, n=60) [1 of 5 days]\n- first_person: 1.17x (4% vs 4%, n=34) [4 of 5 days]\n\nHeld up most of the week (over-indexed on most of the last 7 daily reports):\n- dur46-90s: 4 of 5 days at 1.1x or more\n- dur>90s: 5 of 5 days at 1.1x or more\n- brilliant/blunder: 5 of 5 days at 1.1x or more\n- mate_in_n: 5 of 5 days at 1.1x or more\n- first_person: 4 of 5 days at 1.1x or more\n\nWords over-represented in winning titles: happy (3.99x), old (3.99x), royal (3.99x), genius (3.19x), in2 (3.19x), meow (3.1x), safest (2.99x), fischer (2.85x), only (2.85x), boss (2.79x).\n\nWinning traits my recent titles rarely use: dur46-90s (winners 15%, me 0%); dur>90s (winners 5%, me 0%); brilliant/blunder (winners 36%, me 0%); mate_in_n (winners 5%, me 0%); caps_word (winners 28%, me 0%).\n\nBreaking now (under 36h old and already beating their channel):\n- \"EnPordsant\" · 9.7x its channel's normal · 416,093 views in 30h · 6s · https://youtube.com/shorts/n6oC7aEROoA\n- \"💔 HE LOST THE CROWN 😭 BUT WON EVERYONE'S HEART! ❤️ #chess #gukesh\" · 6.0x its channel's normal · 35,610 views in 22h · 30s · https://youtube.com/shorts/PB24BPAiWvI\n- \"Black To Play Mate In 2 🤔🧩♟️ #chess #rook #chess #puzzle #siciliandefense #checkmate\" · 6.0x its channel's normal · 26,081 views in 30h · 7s · https://youtube.com/shorts/yXseaB7hbdk\n- \"The safest king in the world ✅#chessgame #chesscom #chessplayer #chesstactics #chesstraps\" · 5.6x its channel's normal · 408,963 views in 6h · 6s · https://youtube.com/shorts/iXGUBtrDaZU\n- \"💎 WE HAVE A NEW WORLD CHAMPION! 👑 JAVOKHIR SINDAROV! 🇺🇿 #chess #JavokhirSindarov\" · 4.1x its channel's normal · 24,235 views in 26h · 30s · https://youtube.com/shorts/yDDd9zSG42A\n- \"Makes no sense #chess #foryou #shorts #shortvideo\" · 4.0x its channel's normal · 72,832 views in 31h · 8s · https://youtube.com/shorts/jahysTf6bc0\n\nBiggest recent outliers:\n- \"The safest king in the world ✅#chess #chessgame #chesscom #chessplayer #chesstactics #chesstricks\" · 71.9x its channel's normal · 5,230,244 views · 6s · https://youtube.com/shorts/BN3iZ3HmUds\n- \"His Fingers Turned Black… Then Came K2 😳🏔️\" · 71.8x its channel's normal · 2,229,026 views · 51s · https://youtube.com/shorts/3eNaLHs0fLM\n- \"Nobody Knows What the Lion King Intro Means🤯😂\" · 61.6x its channel's normal · 1,910,660 views · 57s · https://youtube.com/shorts/2iHpK0ElC-U\n- \"What type of opponents I get !! ♟️ #chess  #chessshorts  #memes  #checkmate  #brilliantmove #gambit\" · 59.1x its channel's normal · 3,285,344 views · 22s · https://youtube.com/shorts/AA8So27yDUI\n- \"💎 BRILLIANT ROOK SACRIFICE! THE ROOK IS OFFERED… BUT WHY? ##chess #shorts #viral\" · 52.9x its channel's normal · 313,343 views · 11s · https://youtube.com/shorts/E2pRkSjoIWE\n- \"The safest king in the world ✅#chess #chesscom #chessplayer #chesstactics #chesstraps #chessshorts\" · 43.3x its channel's normal · 3,148,725 views · 6s · https://youtube.com/shorts/FeL8U7ZbMwo\n\nThe radar's own proposals (unverified; weigh them yourself):\n- Add emojis and strong adjectives (e.g., \"BRILLIANT\", \"SAFEST\") to titles. Why: Winner titles that include emojis and bold adjectives consistently achieve higher view lifts, suggesting they attract more clicks. Test: Create two versions of the same short: one with a plain title (e.g., \"Grandmaster missed a quiet move\") and one with emojis and adjectives (e.g., \"💎 BRILLIANT QUIET MOVE! Grandmaster missed it\"). Publish both at similar times and compare view‑through rate and total views over 48 hours.\n- Incorporate a direct challenge using second‑person phrasing (e.g., \"Can you...?\") combined with a numeric hook (e.g., \"Mate in 2\"). Why: Winner titles that contain challenge phrasing and numeric puzzle tags (\"mate_in_n\") have documented lift, and combining both may amplify engagement. Test: Release two shorts: one titled \"Can you find Mate in 2? 🤔🧩♟️\" and another titled \"Mate in 2 puzzle\" (no direct address). Track click‑through rate and total views for each over a week.\n\nMy recent titles:\n- Anish Giri spotted this quiet move in a one-minute game. Your turn\n- Black to play. A grandmaster missed the pin here\n- Magnus Carlsen saw this in a one-minute game — can you?\n- Andrew Tang didn't see this deflection. Will you?\n- Grandmaster Stamatis Kourkoulos spotted this decoy in a three-minute game. Your turn\n- Black to play: Grandmaster Grigoriy Oparin found the quiet move. Can you?\n- Can you match Grandmaster Adham Fawzy? Win material.\n- Grandmaster Vladislav Artemiev missed this in a one-minute game — can you see it?\n- Grandmaster Gawain Jones saw this in a three-minute game — can you?\n- Magnus Carlsen didn't see this sacrifice. Will you?\nBest of them: Can you match Grandmaster Adham Fawzy? Win material. (3,130 views).\n\nCaveats: this is correlation from a small, noisy sample, and some listed Shorts may not be chess. Do not copy competitors' titles or content; borrow the structure only. My real metric is how long viewers stay, so check performance_history.json before trusting a views-only pattern.\n\nRead first: memory note chess_puzzle_automation.md\n\nRules: £0 only. Never weaken or bypass the narration gate, the upload gate or the fact checks. Don't disturb running A/B tests - add new ideas as new experiments with their own control.\n\nThis is the weekly radar read. The chess bot's nightly experiment loop already starts and judges tests by itself from levers.json, in the order the radar's stable patterns suggest, and it never runs more than one at a time. Read EXPERIMENTS.md, experiments.py and levers.json first: list what is running and what is queued, and leave them alone. Then propose up to 2 NEW levers worth adding to levers.json, only from the patterns that held up most of the week and that are not already queued. For each: the exact change, why the data supports it, and whether it should be judged on stay rate or views@72h. If nothing qualifies, say so. For the one you rate highest, implement it as an off-by-default lever: failing test first, a sample render (send_sample.yml with loop_values), push, and confirm the next real run is green."
+}

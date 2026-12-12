@@ -1,0 +1,69 @@
+Improve my chess Shorts channel (@CandidateMoves). Repo: @@REPO@@ (GitHub: chess-puzzle-automation).
+
+Evidence from my Shorts Radar on 2026-12-12: 68 competitor channels, 1581 Shorts tracked, 961 old enough to score. Outlier score = a Short's views divided by that channel's normal Short.
+
+Where I am: my last 20 Shorts median 1,102 views at 24h; small competitors (<50k subs, n=855) median 12,904.
+
+Length: my Shorts run a median 18s; the winning Shorts run a median 15s.
+
+What over-indexes among the top quarter of competitor Shorts (share in winners vs share overall):
+- dur46-90s: 1.37x (15% vs 11%, n=105) [4 of 5 days]
+- dur>90s: 1.36x (5% vs 4%, n=38) [5 of 5 days]
+- brilliant/blunder: 1.31x (36% vs 28%, n=268) [5 of 5 days]
+- can_you: 1.29x (5% vs 4%, n=37) [3 of 5 days]
+- mate_in_n: 1.29x (5% vs 4%, n=37) [5 of 5 days]
+- caps_word: 1.26x (28% vs 22%, n=215) [2 of 5 days]
+- long_title(>=12w): 1.26x (8% vs 6%, n=60) [1 of 5 days]
+- first_person: 1.17x (4% vs 4%, n=34) [4 of 5 days]
+
+Held up most of the week (over-indexed on most of the last 7 daily reports):
+- dur46-90s: 4 of 5 days at 1.1x or more
+- dur>90s: 5 of 5 days at 1.1x or more
+- brilliant/blunder: 5 of 5 days at 1.1x or more
+- mate_in_n: 5 of 5 days at 1.1x or more
+- first_person: 4 of 5 days at 1.1x or more
+
+Words over-represented in winning titles: happy (3.99x), old (3.99x), royal (3.99x), genius (3.19x), in2 (3.19x), meow (3.1x), safest (2.99x), fischer (2.85x), only (2.85x), boss (2.79x).
+
+Winning traits my recent titles rarely use: dur46-90s (winners 15%, me 0%); dur>90s (winners 5%, me 0%); brilliant/blunder (winners 36%, me 0%); mate_in_n (winners 5%, me 0%); caps_word (winners 28%, me 0%).
+
+Breaking now (under 36h old and already beating their channel):
+- "EnPordsant" · 9.7x its channel's normal · 416,093 views in 30h · 6s · https://youtube.com/shorts/n6oC7aEROoA
+- "💔 HE LOST THE CROWN 😭 BUT WON EVERYONE'S HEART! ❤️ #chess #gukesh" · 6.0x its channel's normal · 35,610 views in 22h · 30s · https://youtube.com/shorts/PB24BPAiWvI
+- "Black To Play Mate In 2 🤔🧩♟️ #chess #rook #chess #puzzle #siciliandefense #checkmate" · 6.0x its channel's normal · 26,081 views in 30h · 7s · https://youtube.com/shorts/yXseaB7hbdk
+- "The safest king in the world ✅#chessgame #chesscom #chessplayer #chesstactics #chesstraps" · 5.6x its channel's normal · 408,963 views in 6h · 6s · https://youtube.com/shorts/iXGUBtrDaZU
+- "💎 WE HAVE A NEW WORLD CHAMPION! 👑 JAVOKHIR SINDAROV! 🇺🇿 #chess #JavokhirSindarov" · 4.1x its channel's normal · 24,235 views in 26h · 30s · https://youtube.com/shorts/yDDd9zSG42A
+- "Makes no sense #chess #foryou #shorts #shortvideo" · 4.0x its channel's normal · 72,832 views in 31h · 8s · https://youtube.com/shorts/jahysTf6bc0
+
+Biggest recent outliers:
+- "The safest king in the world ✅#chess #chessgame #chesscom #chessplayer #chesstactics #chesstricks" · 71.9x its channel's normal · 5,230,244 views · 6s · https://youtube.com/shorts/BN3iZ3HmUds
+- "His Fingers Turned Black… Then Came K2 😳🏔️" · 71.8x its channel's normal · 2,229,026 views · 51s · https://youtube.com/shorts/3eNaLHs0fLM
+- "Nobody Knows What the Lion King Intro Means🤯😂" · 61.6x its channel's normal · 1,910,660 views · 57s · https://youtube.com/shorts/2iHpK0ElC-U
+- "What type of opponents I get !! ♟️ #chess  #chessshorts  #memes  #checkmate  #brilliantmove #gambit" · 59.1x its channel's normal · 3,285,344 views · 22s · https://youtube.com/shorts/AA8So27yDUI
+- "💎 BRILLIANT ROOK SACRIFICE! THE ROOK IS OFFERED… BUT WHY? ##chess #shorts #viral" · 52.9x its channel's normal · 313,343 views · 11s · https://youtube.com/shorts/E2pRkSjoIWE
+- "The safest king in the world ✅#chess #chesscom #chessplayer #chesstactics #chesstraps #chessshorts" · 43.3x its channel's normal · 3,148,725 views · 6s · https://youtube.com/shorts/FeL8U7ZbMwo
+
+The radar's own proposals (unverified; weigh them yourself):
+- Add emojis and strong adjectives (e.g., "BRILLIANT", "SAFEST") to titles. Why: Winner titles that include emojis and bold adjectives consistently achieve higher view lifts, suggesting they attract more clicks. Test: Create two versions of the same short: one with a plain title (e.g., "Grandmaster missed a quiet move") and one with emojis and adjectives (e.g., "💎 BRILLIANT QUIET MOVE! Grandmaster missed it"). Publish both at similar times and compare view‑through rate and total views over 48 hours.
+- Incorporate a direct challenge using second‑person phrasing (e.g., "Can you...?") combined with a numeric hook (e.g., "Mate in 2"). Why: Winner titles that contain challenge phrasing and numeric puzzle tags ("mate_in_n") have documented lift, and combining both may amplify engagement. Test: Release two shorts: one titled "Can you find Mate in 2? 🤔🧩♟️" and another titled "Mate in 2 puzzle" (no direct address). Track click‑through rate and total views for each over a week.
+
+My recent titles:
+- Anish Giri spotted this quiet move in a one-minute game. Your turn
+- Black to play. A grandmaster missed the pin here
+- Magnus Carlsen saw this in a one-minute game — can you?
+- Andrew Tang didn't see this deflection. Will you?
+- Grandmaster Stamatis Kourkoulos spotted this decoy in a three-minute game. Your turn
+- Black to play: Grandmaster Grigoriy Oparin found the quiet move. Can you?
+- Can you match Grandmaster Adham Fawzy? Win material.
+- Grandmaster Vladislav Artemiev missed this in a one-minute game — can you see it?
+- Grandmaster Gawain Jones saw this in a three-minute game — can you?
+- Magnus Carlsen didn't see this sacrifice. Will you?
+Best of them: Can you match Grandmaster Adham Fawzy? Win material. (3,130 views).
+
+Caveats: this is correlation from a small, noisy sample, and some listed Shorts may not be chess. Do not copy competitors' titles or content; borrow the structure only. My real metric is how long viewers stay, so check performance_history.json before trusting a views-only pattern.
+
+Read first: memory note chess_puzzle_automation.md
+
+Rules: £0 only. Never weaken or bypass the narration gate, the upload gate or the fact checks. Don't disturb running A/B tests - add new ideas as new experiments with their own control.
+
+This is the weekly radar read. The chess bot's nightly experiment loop already starts and judges tests by itself from levers.json, in the order the radar's stable patterns suggest, and it never runs more than one at a time. Read EXPERIMENTS.md, experiments.py and levers.json first: list what is running and what is queued, and leave them alone. Then propose up to 2 NEW levers worth adding to levers.json, only from the patterns that held up most of the week and that are not already queued. For each: the exact change, why the data supports it, and whether it should be judged on stay rate or views@72h. If nothing qualifies, say so. For the one you rate highest, implement it as an off-by-default lever: failing test first, a sample render (send_sample.yml with loop_values), push, and confirm the next real run is green.
