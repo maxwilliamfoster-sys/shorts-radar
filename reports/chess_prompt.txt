@@ -1,0 +1,68 @@
+Improve my chess Shorts channel (@CandidateMoves). Repo: @@REPO@@ (GitHub: chess-puzzle-automation).
+
+Evidence from my Shorts Radar on 2026-12-19: 64 competitor channels, 1493 Shorts tracked, 1009 old enough to score. Outlier score = a Short's views divided by that channel's normal Short.
+
+Where I am: my last 19 Shorts median 1,088 views at 24h; small competitors (<50k subs, n=791) median 16,146.
+
+Length: my Shorts run a median 18s; the winning Shorts run a median 14s.
+
+What over-indexes among the top quarter of competitor Shorts (share in winners vs share overall):
+- can_you: 1.63x (11% vs 6%, n=66) [5 of 6 days]
+- second_person: 1.4x (14% vs 10%, n=100) [3 of 6 days]
+- dur>90s: 1.21x (4% vs 3%, n=33) [4 of 6 days]
+- dur46-90s: 1.2x (10% vs 8%, n=80) [6 of 6 days]
+- mate_in_n: 1.2x (7% vs 6%, n=60) [5 of 6 days]
+- famous_player: 1.19x (37% vs 31%, n=314) [4 of 6 days]
+- posted_18-24utc: 1.18x (21% vs 18%, n=179) [6 of 6 days]
+- question: 1.18x (17% vs 14%, n=142) [2 of 6 days]
+
+Held up most of the week (over-indexed on most of the last 7 daily reports):
+- can_you: 5 of 6 days at 1.1x or more
+- dur46-90s: 6 of 6 days at 1.1x or more
+- mate_in_n: 5 of 6 days at 1.1x or more
+- posted_18-24utc: 6 of 6 days at 1.1x or more
+- caps_word: 5 of 6 days at 1.1x or more
+
+Words over-represented in winning titles: happy (3.99x), birthday (3.19x), majestic (3.19x), beat (3.19x), old (3.19x), gothamchess (2.24x), safest (2.22x), sac (2.22x), insane (2.22x), boss (2.22x).
+
+Winning traits my recent titles rarely use: dur>90s (winners 4%, me 0%); dur46-90s (winners 10%, me 0%).
+
+Breaking now (under 36h old and already beating their channel):
+- "UNO REVERSE IN CHESS 🫣😂#chess #chessgame #chesspuzzle#ajedrez#checkmate#magnuscarlsen#шахматы#shorts" · 44.5x its channel's normal · 1,541,612 views in 28h · 8s · https://youtube.com/shorts/gLzR_m4ulS8
+- "The Rook 🫨🫨🫨🫨#chess #chessgame #chesspuzzle#ajedrez #checkmate #magnuscarlsen#шахматы#shorts" · 18.6x its channel's normal · 642,621 views in 20h · 16s · https://youtube.com/shorts/LDWcMCpO-uI
+- "Is this brilliant or blunder?🤔" · 14.6x its channel's normal · 1,640,493 views in 21h · 11s · https://youtube.com/shorts/Wr3Y5r_7egU
+- "Gukesh's NEW Instagram post is breaking the internet 😳❤️ #gukesh #chess #shorts" · 4.9x its channel's normal · 2,500 views in 19h · 21s · https://youtube.com/shorts/GprUESYy0IQ
+- "Only few chess player can solve this puzzle 🤔🔥 #chess" · 4.1x its channel's normal · 74,125 views in 29h · 10s · https://youtube.com/shorts/8vaXD0AFNvY
+- "The knight 🔥🥶☠️#chess #chessgame #chesspuzzle#ajedrez #checkmate #magnuscarlsen#шахматы#shorts" · 4.0x its channel's normal · 137,374 views in 32h · 14s · https://youtube.com/shorts/9YQHZ6V7tWk
+
+Biggest recent outliers:
+- "Happy Birthday Javokhir Sindarov 🥳 #sindarov #uzbekistan #chess" · 293.4x its channel's normal · 148,768 views · 39s · https://youtube.com/shorts/ZLR_SSQ7SSY
+- "Sindarov Beats Gukesh & Nodirbek Came to Hug Him 🇺🇿❤️ #uzbek #abdusattorov #sindarov #shorts" · 87.1x its channel's normal · 64,812 views · 19s · https://youtube.com/shorts/rPH79b7V2RU
+- "Gukesh's NERVES MID-GAME 😳 Dry Fruits, Calm Down | Game 11 #gukesh #sindarov #chess #shorts" · 72.4x its channel's normal · 36,839 views · 25s · https://youtube.com/shorts/RDFgvq42VgM
+- "His Fingers Turned Black… Then Came K2 😳🏔️" · 71.8x its channel's normal · 2,229,026 views · 51s · https://youtube.com/shorts/3eNaLHs0fLM
+- "Sindarov's First Loss! 😱 Gukesh Strikes Back #sindarov #gukesh #chess #shorts" · 65.0x its channel's normal · 33,080 views · 12s · https://youtube.com/shorts/La171kEeoGY
+- "What type of opponents I get !! ♟️ #chess  #chessshorts  #memes  #checkmate  #brilliantmove #gambit" · 58.0x its channel's normal · 3,285,344 views · 22s · https://youtube.com/shorts/AA8So27yDUI
+
+The radar's own proposals (unverified; weigh them yourself):
+- Use emojis and strong emotional words (e.g., “😳”, “🔥”, “🥳”) in the title. Why: Winner titles with emojis and emotive language (e.g., “Happy Birthday Javokhir Sindarov 🥳…”, “💎 BRILLIANT ROOK SACRIFICE! …”) consistently outperform; emojis attract attention and align with the “caps_word” lift (1.17) Test: Produce a batch of 5 Shorts with emoji‑rich titles and 5 Shorts with plain text titles. Keep all other variables constant (duration, posting time). Measure relative view counts and audience retention over a week.
+
+My recent titles:
+- Mate in 2 — against Anish Giri in a one-minute game. Can you?
+- Magnus Carlsen played the winning move here. Can you find it?
+- Alireza Firouzja missed this in a 30-second game — can you see it?
+- A grandmaster saw this in a one-minute game — can you?
+- A grandmaster didn't see this deflection. Will you?
+- Grandmaster Vladislav Artemiev found this in a three-minute game. Can you?
+- Black to play: Anish Giri found the free piece. Can you?
+- Magnus Carlsen didn't see this pin. Will you?
+- Alireza Firouzja played the winning move here. Can you find it?
+- Can you spot what a grandmaster missed in a five-minute game?
+Best of them: A grandmaster played the winning move here. Can you find it? (1,909 views).
+
+Caveats: this is correlation from a small, noisy sample, and some listed Shorts may not be chess. Do not copy competitors' titles or content; borrow the structure only. My real metric is how long viewers stay, so check performance_history.json before trusting a views-only pattern.
+
+Read first: memory note chess_puzzle_automation.md
+
+Rules: £0 only. Never weaken or bypass the narration gate, the upload gate or the fact checks. Don't disturb running A/B tests - add new ideas as new experiments with their own control.
+
+This is the weekly radar read. The chess bot's nightly experiment loop already starts and judges tests by itself from levers.json, in the order the radar's stable patterns suggest, and it never runs more than one at a time. Read EXPERIMENTS.md, experiments.py and levers.json first: list what is running and what is queued, and leave them alone. Then propose up to 2 NEW levers worth adding to levers.json, only from the patterns that held up most of the week and that are not already queued. For each: the exact change, why the data supports it, and whether it should be judged on stay rate or views@72h. If nothing qualifies, say so. For the one you rate highest, implement it as an off-by-default lever: failing test first, a sample render (send_sample.yml with loop_values), push, and confirm the next real run is green.
