@@ -1,0 +1,65 @@
+Improve my chess Shorts channel (@CandidateMoves). Repo: @@REPO@@ (GitHub: chess-puzzle-automation).
+
+Evidence from my Shorts Radar on 2027-01-02: 59 competitor channels, 1455 Shorts tracked, 1033 old enough to score. Outlier score = a Short's views divided by that channel's normal Short.
+
+Where I am: my last 19 Shorts median 1,130 views at 24h; small competitors (<50k subs, n=721) median 26,933.
+
+Length: my Shorts run a median 30s; the winning Shorts run a median 12s.
+
+What over-indexes among the top quarter of competitor Shorts (share in winners vs share overall):
+- mate_in_n: 1.57x (9% vs 6%, n=61) [7 of 7 days]
+- number: 1.24x (19% vs 15%, n=157) [6 of 7 days]
+- caps_word: 1.22x (29% vs 23%, n=241) [7 of 7 days]
+- posted_18-24utc: 1.14x (18% vs 16%, n=161) [7 of 7 days]
+
+Held up most of the week (over-indexed on most of the last 7 daily reports):
+- mate_in_n: 7 of 7 days at 1.1x or more
+- number: 6 of 7 days at 1.1x or more
+- caps_word: 7 of 7 days at 1.1x or more
+- posted_18-24utc: 7 of 7 days at 1.1x or more
+
+Words over-represented in winning titles: safest (3.45x), lol (3.22x), sarin (3.22x), took (3.22x), reverse (3.13x), uno (3.01x), nihal (2.87x), insane (2.47x), king (2.38x), gothamchess (2.3x).
+
+Winning traits my recent titles rarely use: caps_word (winners 29%, me 0%).
+
+Breaking now (under 36h old and already beating their channel):
+- "💎 BRILLIANT BISHOP SACRIFICE! #chess #shorts #magnus #hikaru" · 513.7x its channel's normal · 1,331,035 views in 28h · 14s · https://youtube.com/shorts/-02jKG5t5C4
+- "QUEEN SACRIFICE: Brilliant or Blunder 🤔🔥⁉️ #chess" · 10.3x its channel's normal · 539,322 views in 33h · 8s · https://youtube.com/shorts/JTplW6G5KFQ
+- "UNO REVERSE IN CHESS 🫣😂#chess #chessgame #chesspuzzle#ajedrez#checkmate#magnuscarlsen#шахматы#shorts" · 7.8x its channel's normal · 346,664 views in 21h · 8s · https://youtube.com/shorts/wXxiWt0d3gQ
+- "UNO REVERSE IN CHESS 🫣😂#chess #chessgame #chesspuzzle#ajedrez#checkmate#magnuscarlsen#шахматы#shorts" · 6.2x its channel's normal · 279,184 views in 29h · 9s · https://youtube.com/shorts/3eLbi5HP4yw
+- "Queen trapped in 8 moves!#chess#chesstactics#chessstrategy#chessshorts#chessmaster#chesscom" · 5.4x its channel's normal · 47,151 views in 31h · 30s · https://youtube.com/shorts/VAhnGya4yt0
+- "BRILLIANT MOVE 💎💎💎#chess #chessgame #chesspuzzle#ajedrez #checkmate #magnuscarlsen#шахматы#shorts" · 4.1x its channel's normal · 184,721 views in 33h · 13s · https://youtube.com/shorts/5V5q0ua_A9Y
+
+Biggest recent outliers:
+- "💎 BRILLIANT CHESS MOVE! #chess #shorts #viral" · 556.0x its channel's normal · 1,440,574 views · 14s · https://youtube.com/shorts/xPudWq57NGA
+- "💎 INSANE ROOK SACRIFICE! #chess #shorts #magnus #hikaru" · 415.7x its channel's normal · 1,077,066 views · 13s · https://youtube.com/shorts/sYC9l-WUEnk
+- "2023: rivals at the board... 2026: World Champion 🏆🇺🇿🇰🇿" · 172.4x its channel's normal · 2,764,864 views · 16s · https://youtube.com/shorts/OikarPPa258
+- "NIHAL SARIN KNOCKS OUT HIKARU 🇮🇳🔥 Next Stop: London! ✈️ #nihalsarin  #shorts #viral" · 169.5x its channel's normal · 26,519 views · 11s · https://youtube.com/shorts/nKVHX80_020
+- "Hikaru & Alireza Say BYE BYE! 👋😂 Nihal & Sindarov Fly to LONDON ✈️ #chess #shorts" · 152.1x its channel's normal · 24,332 views · 12s · https://youtube.com/shorts/m6Ik78Yjm5g
+- ""OOOHH YEAH!! MUST BE OUT OF QUEENS 😂💀"" · 123.5x its channel's normal · 6,642,827 views · 16s · https://youtube.com/shorts/RT9GiufZys4
+
+The radar's own proposals (unverified; weigh them yourself):
+- Add a diamond emoji (💎) at the start of titles and include the word "BRILLIANT" in uppercase.. Why: Winner titles that include the diamond emoji and the word BRILLIANT consistently achieve higher view lifts, indicating strong audience attraction to these visual and textual cues. Test: Create two versions of the same short: one with the original title and one with the modified title (e.g., "💎 BRILLIANT QUEEN TRAP! #chess #shorts"). Publish them in similar time slots and compare view counts, watch time, and engagement over a 7‑day period.
+- Incorporate a capitalized, attention‑grabbing phrase ending with an emoji, such as "OOOHH YEAH!!" or "UNO REVERSE IN CHESS 🫣😂".. Why: Winner titles that end with expressive emojis and exaggerated phrases show a lift, suggesting they boost click‑through rates through heightened emotional appeal. Test: Produce a set of Shorts where half use the new phrasing with emojis (e.g., "OOOHH YEAH!! QUEEN TRAP 🫣😂") and half keep the original neutral titles. Track CTR and average view duration for each group over a two‑week period.
+- Add a hashtag for a famous player (e.g., #magnus or #hikaru) and include the word "sacrifice" or "move" in the title.. Why: Winner titles featuring famous player tags and the terms "sacrifice" or "move" have a lift, indicating that leveraging popular player names and specific chess terminology draws more viewers. Test: Release paired Shorts: one set with titles like "BRILLIANT BISHOP SACRIFICE! #magnus #chess" and another set without player hashtags. Compare performance metrics (views, likes, shares) across the two groups for at least 10 videos.
+
+My recent titles:
+- Who Wins? 8 Knights vs 8 Bishops #chess #shorts
+- A grandmaster spotted this mate in 2 in a five-minute game. Your turn
+- A grandmaster didn't see this sacrifice. Will you?
+- 8 Bishops vs 3 Queens: Who Wins? #chess #shorts
+- 8 Pawns vs 2 Rooks: Who Wins? #chess #shorts
+- Black to play. Grandmaster Haik Martirosyan missed the discovered attack here
+- White to play: a grandmaster found the quiet move. Can you?
+- A grandmaster missed this in a three-minute game — can you see it?
+- Find the best move — even a grandmaster missed it. Can you?
+- Alireza Firouzja faced this mate in 2 in a one-minute game. Can you find it?
+Best of them: A grandmaster missed this in a one-minute game — can you see it? (4,404 views).
+
+Caveats: this is correlation from a small, noisy sample, and some listed Shorts may not be chess. Do not copy competitors' titles or content; borrow the structure only. My real metric is how long viewers stay, so check performance_history.json before trusting a views-only pattern.
+
+Read first: memory note chess_puzzle_automation.md
+
+Rules: £0 only. Never weaken or bypass the narration gate, the upload gate or the fact checks. Don't disturb running A/B tests - add new ideas as new experiments with their own control.
+
+This is the weekly radar read. The chess bot's nightly experiment loop already starts and judges tests by itself from levers.json, in the order the radar's stable patterns suggest, and it never runs more than one at a time. Read EXPERIMENTS.md, experiments.py and levers.json first: list what is running and what is queued, and leave them alone. Then propose up to 2 NEW levers worth adding to levers.json, only from the patterns that held up most of the week and that are not already queued. For each: the exact change, why the data supports it, and whether it should be judged on stay rate or views@72h. If nothing qualifies, say so. For the one you rate highest, implement it as an off-by-default lever: failing test first, a sample render (send_sample.yml with loop_values), push, and confirm the next real run is green.
